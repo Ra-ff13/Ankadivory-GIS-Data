@@ -1,0 +1,5 @@
+﻿Scenario;Built-up 2046 (km2);New built-up 2026-2046 (km2);from Rice (km2);from Other Croplands (km2);from Natural Vegetation (km2);from Bare Soil (km2);from Water (km2);Built-up within 1 km of the site (%);within 5 km of the site (%)
+Observed 2026;228.0123;0.0;0.0;0.0;0.0;0.0;0.0;5.965;6.9613
+S1_1985_2026;333.3456;105.3333;8.9064;77.1048;9.927;8.5797;0.8154;10.0086;11.1479
+S2_2006_2026;277.8453;49.833;8.0946;31.9347;6.1173;3.5379;0.1485;6.3665;7.4564
+S3_Heritage_Buffer;277.8453;49.833;8.0946;31.9347;6.1173;3.5379;0.1485;5.965;7.4403

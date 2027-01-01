@@ -1,0 +1,7 @@
+﻿From / To (probability over the period);Water;Rice Paddies;Other Croplands;Natural Vegetation;Bare Soil;Built-up Areas
+Water;0.207;0.3727;0.0941;0.0047;0.0063;0.3152
+Rice Paddies;0.0102;0.8398;0.0861;0.011;0.0082;0.0447
+Other Croplands;0.0003;0.1014;0.5582;0.1658;0.0704;0.1039
+Natural Vegetation;0.0;0.019;0.209;0.7097;0.049;0.0133
+Bare Soil;0.0005;0.0047;0.2493;0.2145;0.3451;0.1858
+Built-up Areas;0.0035;0.0543;0.0881;0.0268;0.0325;0.7948

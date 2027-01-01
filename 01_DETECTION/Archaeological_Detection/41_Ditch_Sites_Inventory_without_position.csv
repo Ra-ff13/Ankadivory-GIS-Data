@@ -1,0 +1,16 @@
+﻿Site_ID;Name;Status;Source;Confidence;Area_ha;Perimeter_m;Length_m;Width_m;Circularity;Compactness;Elongation;Elevation_m;Slope_deg;TPI_1km_m;Height_above_stream_m;Dist_stream_m;Dist_rice_m;Dist_water_m;Dist_built_m;Dist_road_m;Detector_rank;Detector_n;Detector_score
+ANK-01;Ankadivory Avaratra;Documented;"Field mission, June 2025; Wright (2007)";;1.98;507;161;154;0.97;1.0;1.04;1294;4.1;9.9;27;361;350;1224;67;67;2.0;491;0.315
+DOC-02;Ambohidahy;Documented;Wright (2007);;3.26;840;274;187;0.58;0.78;1.46;1391;7.3;42.2;132;1239;450;2263;376;120;;284;
+DOC-03;Ambohinanjakana;Documented;Wright (2007);;1.58;528;196;112;0.71;0.9;1.75;1481;6.6;73.8;151;1154;706;2713;624;485;;491;
+DOC-04;Ambatomanankasina 1;Documented;Field mission, June 2025;;1.31;435;158;112;0.87;0.98;1.41;1313;9.0;3.6;51;313;270;1298;875;638;13.0;299;0.249
+DOC-05;Ambatomanankasina 2;Documented;Field mission, June 2025;;1.74;482;164;135;0.94;1.0;1.21;1287;3.0;3.0;24;190;127;1360;1084;300;2.0;299;0.321
+DOC-06;Andrefandrano;Documented;Field mission, June 2025;;2.54;608;233;135;0.86;1.0;1.73;1296;3.0;15.3;29;228;192;1300;1142;60;9.0;299;0.261
+CAN-01;;Candidate;Visual;Low;1.06;415;142;90;0.78;1.0;1.58;1280;1.5;-1.0;13;134;127;1194;212;150;;491;
+CAN-03;;Candidate;"Visual; polar contour";Low;0.78;314;100;100;1.0;1.0;1.0;1283;10.2;3.1;17;95;95;1048;313;180;10.0;491;0.277
+CAN-04;;Candidate;Polar contour, visual check;High;1.35;420;132;129;0.96;1.0;1.03;1290;2.2;15.5;39;547;277;2249;277;67;2.0;284;0.343
+CAN-05;;Candidate;Polar contour, visual check;Medium;1.74;565;232;95;0.68;0.95;2.44;1448;6.4;78.4;183;1209;492;1888;752;108;;284;
+CAN-06;;Candidate;Polar contour, visual check;High;0.62;286;93;86;0.96;1.0;1.07;1332;4.2;14.4;54;319;180;1933;1065;417;1.0;299;0.331
+CAN-07;;Candidate;Polar contour, visual check;Medium;0.36;218;69;64;0.95;1.0;1.07;1383;5.6;14.9;83;335;124;2975;566;42;7.0;299;0.267
+CAN-08;;Candidate;Visual;High;0.34;210;68;62;0.96;1.0;1.09;1282;5.6;9.0;20;424;180;693;543;175;;299;
+CAN-09;;Candidate;Visual;Medium;0.14;140;46;40;0.93;1.0;1.15;1328;3.7;11.6;50;553;330;1885;395;201;;491;
+CAN-10;;Candidate;Polar contour, visual check;Medium;0.35;214;67;65;0.95;1.0;1.03;1300;3.2;9.6;25;170;192;2202;745;192;38.0;299;0.226

@@ -1,0 +1,16 @@
+Date;Variable;Median_City;Median_Elsewhere;AUC;Separability
+1985-03-08;Slope;3.053;11.47;0.177;0.823
+1985-03-08;Height_Above_Nearest_Stream;7.986;45.286;0.203;0.797
+1985-03-08;Topographic_Position_Index_1km;0.56;5.656;0.427;0.573
+1985-03-08;Distance_Water;305.941;301.496;0.493;0.507
+1985-03-08;Distance_Main_Roads;60.0;2887.646;0.053;0.947
+2006-05-21;Slope;3.228;4.08;0.466;0.534
+2006-05-21;Height_Above_Nearest_Stream;6.488;2.803;0.58;0.58
+2006-05-21;Topographic_Position_Index_1km;-0.399;-12.42;0.758;0.758
+2006-05-21;Distance_Water;324.5;210.0;0.56;0.56
+2006-05-21;Distance_Main_Roads;90.0;2212.691;0.061;0.939
+2026-05-20;Slope;3.214;3.475;0.501;0.501
+2026-05-20;Height_Above_Nearest_Stream;6.142;2.386;0.57;0.57
+2026-05-20;Topographic_Position_Index_1km;-0.424;-9.483;0.691;0.691
+2026-05-20;Distance_Water;335.41;276.586;0.536;0.536
+2026-05-20;Distance_Main_Roads;108.167;1942.833;0.085;0.915

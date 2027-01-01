@@ -1,0 +1,8 @@
+﻿Variable;Moran's I;z-score (499 permutations);pseudo p-value
+Built_1985;0.69211;148.01071;0.002
+Built_2006;0.76033;172.18984;0.002
+Built_2026;0.83753;172.86657;0.002
+Change_2006_2026;0.57258;124.29584;0.002
+Rice_2006;0.71497;163.46057;0.002
+OLS residuals;0.53171;127.2524;0.002
+GWR residuals (100 neighbours);0.12272;27.46139;0.002

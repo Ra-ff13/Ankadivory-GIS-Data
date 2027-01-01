@@ -1,0 +1,59 @@
+{
+  "product": "7374720101 R1C2",
+  "date": "2025-04-25",
+  "sun_elevation": 50.12,
+  "earth_sun_distance_factor_d2": 1.0111391979015878,
+  "gain_irradiance": {
+    "P": [
+      10.33,
+      1549.0
+    ],
+    "B0": [
+      8.1,
+      1915.0
+    ],
+    "B1": [
+      8.13,
+      1831.0
+    ],
+    "B2": [
+      9.08,
+      1594.0
+    ],
+    "B3": [
+      13.38,
+      1060.0
+    ]
+  },
+  "level": "TOA reflectance, no atmospheric correction",
+  "median": "5x5 px",
+  "gaussian_before_sobel_px": 1,
+  "LoG_sigma_px": 3,
+  "highpass_sigma_px": 20,
+  "canny": {
+    "sigma_px": 3,
+    "low_quantile": 0.8,
+    "high_quantile": 0.94
+  },
+  "tophat_disk_radius_px": 6,
+  "GLCM": {
+    "pixel_m": 1,
+    "levels": 8,
+    "window": 11,
+    "offset": 1,
+    "directions": 4
+  },
+  "pansharpening": "Brovey, weights 0.25 each, visual use only",
+  "PCA_variance_pct": [
+    75.06381536309827,
+    20.766290450364327,
+    3.7832949739124713,
+    0.3865992126249155
+  ],
+  "MNF_SNR": [
+    12.982584620592782,
+    7.973819888461467,
+    6.417329523476537,
+    2.061409939171602
+  ]
+}

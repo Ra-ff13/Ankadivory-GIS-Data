@@ -1,0 +1,11 @@
+{
+  "target": 8,
+  "rules_in_order": [
+    "City_Enrichment > 10 : group 5",
+    "SWIR1 < 0.11 and NDVI < 0.5 : group 1",
+    "NDVI >= 0.65 : group 2",
+    "BSI >= 0.13 : group 4",
+    "otherwise : group 3"
+  ],
+  "note": "thresholds chosen after examining cluster means"
+}

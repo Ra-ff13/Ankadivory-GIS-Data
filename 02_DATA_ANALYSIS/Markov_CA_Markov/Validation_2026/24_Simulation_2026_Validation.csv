@@ -1,0 +1,4 @@
+﻿Model;Overall agreement;Total disagreement;Quantity disagreement;Allocation disagreement;Figure of Merit, all changes;New built-up: hits (km2);misses (km2);false alarms (km2);Figure of Merit, new built-up;Built-up overlap (F1)
+CA-Markov 2026;0.6209;0.3791;0.1108;0.2683;0.2433;45.1071;71.4411;83.0178;0.226;0.5882
+Persistence (no change after 2006);0.6297;0.3703;0.1162;0.2541;0.0;0.0;116.5482;0.0;0.0;0.5515
+Markov quantities with random potential;0.5651;0.4349;0.1108;0.3241;0.1771;29.9817;86.5665;98.1432;0.1397;0.5314

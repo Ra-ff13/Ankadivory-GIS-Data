@@ -1,0 +1,16 @@
+Date;Group;Name;Clusters;Share_of_valid_pct;Beyond_15km_of_centre_pct
+1985-03-08;1;Water, wet and shaded surfaces;1,2;2.55;
+1985-03-08;2;Dense green vegetation;3,10,12;23.65;
+1985-03-08;3;Intermediate vegetation and crops;4,5,9,11;55.02;
+1985-03-08;4;Dry soil and sparse vegetation;6,7;17.86;
+1985-03-08;5;Built-up areas, valley floors and similar soils;8;0.92;69.97
+2006-05-21;1;Water, wet and shaded surfaces;1;5.09;
+2006-05-21;2;Dense green vegetation;6,12;7.61;
+2006-05-21;3;Intermediate vegetation and crops;2,8,9;35.49;
+2006-05-21;4;Dry soil and sparse vegetation;4,5,7,10,11;48.23;
+2006-05-21;5;Built-up areas, valley floors and similar soils;3;3.57;66.25
+2026-05-20;1;Water, wet and shaded surfaces;1;5.57;
+2026-05-20;2;Dense green vegetation;5,11;8.2;
+2026-05-20;3;Intermediate vegetation and crops;3,4,6,8;61.64;
+2026-05-20;4;Dry soil and sparse vegetation;7,9,10;21.41;
+2026-05-20;5;Built-up areas, valley floors and similar soils;2;3.17;49.95

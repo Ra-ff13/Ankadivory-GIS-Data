@@ -1,0 +1,19 @@
+﻿Indicator;Value
+Common area (km2);2807.8362
+Agreement Landsat - Sentinel-2 (30 m);0.7116
+Cohen kappa between maps;0.5806
+Test points;66
+Sentinel-2 accuracy on test points;0.7576
+Landsat accuracy on the same points;0.7273
+
+Area (km2);Water;Rice Paddies;Other Croplands;Natural Vegetation;Bare Soil;Built-up Areas
+Landsat 20 May 2026;15.3522;228.4047;1107.5841;1086.5277;139.8357;230.1318
+Sentinel-2 4 May 2026;13.7349;231.9327;1275.8976;847.6101;92.0484;346.6125
+
+Landsat (rows) / Sentinel-2 (columns), km2;Water;Rice Paddies;Other Croplands;Natural Vegetation;Bare Soil;Built-up Areas
+Water;10.2393;4.0266;0.0459;0.0783;0.0081;0.954
+Rice Paddies;2.4255;167.5098;30.537;0.4599;0.4815;26.991
+Other Croplands;0.5193;44.7309;830.6595;106.5645;37.1412;87.9687
+Natural Vegetation;0.1656;3.1095;338.4882;735.2973;2.259;7.2081
+Bare Soil;0.0036;7.7166;60.1731;1.7622;50.499;19.6812
+Built-up Areas;0.3816;4.8393;15.9939;3.4479;1.6596;203.8095

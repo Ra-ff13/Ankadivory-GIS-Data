@@ -1,0 +1,319 @@
+{
+  "grid": {
+    "crs": "EPSG:32738",
+    "geotransform": [
+      709245,
+      30,
+      0,
+      7961635,
+      0,
+      -30
+    ],
+    "columns": 3066,
+    "rows": 3080
+  },
+  "scale": 2.75e-05,
+  "offset": -0.2,
+  "valid_DN": [
+    7273,
+    43636
+  ],
+  "updated": "2026-12-25 15:47",
+  "scenes": {
+    "2026-05-20": {
+      "output": "04_Preprocessing\\01_Landsat_2026-05-20_SR_6bands_30m.tif",
+      "inputs": [
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B2.TIF",
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B3.TIF",
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B4.TIF",
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B5.TIF",
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B6.TIF",
+        "LC09_L2SP_159073_20260520_20260521_02_T1_SR_B7.TIF"
+      ],
+      "QA_PIXEL": true,
+      "QA_RADSAT": true,
+      "cloud_mask_pixels": 70913,
+      "pixels_in_extent": 9189184,
+      "valid_pixels": 9118088,
+      "valid_percent": 99.226,
+      "below_valid_range": {
+        "BLUE": 4084,
+        "GREEN": 552,
+        "RED": 266,
+        "NIR": 1,
+        "SWIR1": 0,
+        "SWIR2": 2
+      },
+      "above_valid_range": {
+        "BLUE": 0,
+        "GREEN": 0,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 1,
+        "SWIR2": 8
+      },
+      "raised_to_zero": {
+        "BLUE": 2279,
+        "GREEN": 376,
+        "RED": 188,
+        "NIR": 1,
+        "SWIR1": 0,
+        "SWIR2": 2
+      },
+      "statistics": {
+        "BLUE": {
+          "min": 0.0,
+          "p2": 0.0134,
+          "median": 0.0361,
+          "mean": 0.0365,
+          "p98": 0.0644,
+          "max": 0.4538,
+          "std": 0.0125
+        },
+        "GREEN": {
+          "min": 0.0002,
+          "p2": 0.0294,
+          "median": 0.0644,
+          "mean": 0.065,
+          "p98": 0.1068,
+          "max": 0.5329,
+          "std": 0.0186
+        },
+        "RED": {
+          "min": 0.0029,
+          "p2": 0.0263,
+          "median": 0.084,
+          "mean": 0.085,
+          "p98": 0.1552,
+          "max": 0.5984,
+          "std": 0.0312
+        },
+        "NIR": {
+          "min": 0.0,
+          "p2": 0.1205,
+          "median": 0.2286,
+          "mean": 0.2282,
+          "p98": 0.3338,
+          "max": 0.6723,
+          "std": 0.0492
+        },
+        "SWIR1": {
+          "min": 0.0009,
+          "p2": 0.0734,
+          "median": 0.2211,
+          "mean": 0.2199,
+          "p98": 0.3604,
+          "max": 0.9575,
+          "std": 0.0697
+        },
+        "SWIR2": {
+          "min": 0.0,
+          "p2": 0.0361,
+          "median": 0.135,
+          "mean": 0.1341,
+          "p98": 0.2346,
+          "max": 0.9576,
+          "std": 0.0489
+        }
+      },
+      "max_roundtrip_error_DN": 0.00390625
+    },
+    "1985-03-08": {
+      "output": "04_Preprocessing\\01_Landsat_1985-03-08_SR_6bands_30m.tif",
+      "inputs": [
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B1.TIF",
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B2.TIF",
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B3.TIF",
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B4.TIF",
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B5.TIF",
+        "LT05_L2SP_159073_19850308_20200918_02_T1_SR_B7.TIF"
+      ],
+      "QA_PIXEL": true,
+      "QA_RADSAT": true,
+      "cloud_mask_pixels": 9241,
+      "pixels_in_extent": 9189184,
+      "valid_pixels": 9179862,
+      "valid_percent": 99.899,
+      "below_valid_range": {
+        "BLUE": 1,
+        "GREEN": 1,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 645,
+        "SWIR2": 7818
+      },
+      "above_valid_range": {
+        "BLUE": 88,
+        "GREEN": 0,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 5,
+        "SWIR2": 1
+      },
+      "raised_to_zero": {
+        "BLUE": 1,
+        "GREEN": 1,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 645,
+        "SWIR2": 7818
+      },
+      "statistics": {
+        "BLUE": {
+          "min": 0.0,
+          "p2": 0.0155,
+          "median": 0.0299,
+          "mean": 0.0298,
+          "p98": 0.0457,
+          "max": 0.3165,
+          "std": 0.0074
+        },
+        "GREEN": {
+          "min": 0.0,
+          "p2": 0.0321,
+          "median": 0.0575,
+          "mean": 0.0584,
+          "p98": 0.0861,
+          "max": 0.3679,
+          "std": 0.0127
+        },
+        "RED": {
+          "min": 0.0082,
+          "p2": 0.0305,
+          "median": 0.0629,
+          "mean": 0.0643,
+          "p98": 0.1107,
+          "max": 0.3894,
+          "std": 0.0194
+        },
+        "NIR": {
+          "min": 0.0017,
+          "p2": 0.1205,
+          "median": 0.2333,
+          "mean": 0.2325,
+          "p98": 0.3359,
+          "max": 0.603,
+          "std": 0.0499
+        },
+        "SWIR1": {
+          "min": 0.0,
+          "p2": 0.0531,
+          "median": 0.1994,
+          "mean": 0.1948,
+          "p98": 0.3057,
+          "max": 0.6116,
+          "std": 0.0593
+        },
+        "SWIR2": {
+          "min": 0.0,
+          "p2": 0.0255,
+          "median": 0.1018,
+          "mean": 0.1003,
+          "p98": 0.1762,
+          "max": 0.724,
+          "std": 0.0365
+        }
+      },
+      "max_roundtrip_error_DN": 0.001953125
+    },
+    "2006-05-21": {
+      "output": "04_Preprocessing\\01_Landsat_2006-05-21_SR_6bands_30m.tif",
+      "inputs": [
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B1.TIF",
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B2.TIF",
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B3.TIF",
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B4.TIF",
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B5.TIF",
+        "LT05_L2SP_159073_20060521_20200901_02_T1_SR_B7.TIF"
+      ],
+      "QA_PIXEL": true,
+      "QA_RADSAT": true,
+      "cloud_mask_pixels": 39,
+      "pixels_in_extent": 9189184,
+      "valid_pixels": 9189098,
+      "valid_percent": 99.999,
+      "below_valid_range": {
+        "BLUE": 0,
+        "GREEN": 0,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 281,
+        "SWIR2": 2274
+      },
+      "above_valid_range": {
+        "BLUE": 0,
+        "GREEN": 0,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 1,
+        "SWIR2": 4
+      },
+      "raised_to_zero": {
+        "BLUE": 0,
+        "GREEN": 0,
+        "RED": 0,
+        "NIR": 0,
+        "SWIR1": 281,
+        "SWIR2": 2274
+      },
+      "statistics": {
+        "BLUE": {
+          "min": 0.0011,
+          "p2": 0.0175,
+          "median": 0.0387,
+          "mean": 0.039,
+          "p98": 0.0628,
+          "max": 0.4234,
+          "std": 0.0107
+        },
+        "GREEN": {
+          "min": 0.0032,
+          "p2": 0.0318,
+          "median": 0.0657,
+          "mean": 0.0675,
+          "p98": 0.1077,
+          "max": 0.5389,
+          "std": 0.0178
+        },
+        "RED": {
+          "min": 0.0078,
+          "p2": 0.0311,
+          "median": 0.0848,
+          "mean": 0.0854,
+          "p98": 0.1497,
+          "max": 0.5568,
+          "std": 0.028
+        },
+        "NIR": {
+          "min": 0.0028,
+          "p2": 0.1218,
+          "median": 0.2145,
+          "mean": 0.2153,
+          "p98": 0.3176,
+          "max": 0.6124,
+          "std": 0.0455
+        },
+        "SWIR1": {
+          "min": 0.0,
+          "p2": 0.0813,
+          "median": 0.2376,
+          "mean": 0.2351,
+          "p98": 0.3786,
+          "max": 0.7329,
+          "std": 0.0724
+        },
+        "SWIR2": {
+          "min": 0.0,
+          "p2": 0.0346,
+          "median": 0.1389,
+          "mean": 0.1383,
+          "p98": 0.2431,
+          "max": 0.9958,
+          "std": 0.0506
+        }
+      },
+      "max_roundtrip_error_DN": 0.001953125
+    }
+  },
+  "lowest_DN_kept": 6545
+}

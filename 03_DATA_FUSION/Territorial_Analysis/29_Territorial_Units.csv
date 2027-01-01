@@ -1,0 +1,11 @@
+﻿Shared border (%), row unit with column unit;S1 High flat areas (slope < 6 deg, > 15 m above stream);S2 Settled areas (built-up);S3 Dry or semi-irrigated crops;S4 Irrigated rice and floodable land;Other slopes and vegetation
+S1 High flat areas (slope < 6 deg, > 15 m above stream);0.0;7.2123;47.7621;0.5373;44.4882
+S2 Settled areas (built-up);17.5796;0.0;49.6611;19.1299;13.6294
+S3 Dry or semi-irrigated crops;22.8343;9.7406;0.0;16.3492;51.0759
+S4 Irrigated rice and floodable land;1.1148;16.2839;70.9531;0.0;11.6482
+Other slopes and vegetation;27.3726;3.4404;65.7328;3.4542;0.0
+
+Built-up growth and relief;Share of zone (%);Share of new built-up 2006-2026 (%)
+High flat areas;13.3361;19.4474
+Valley floors (< 5 m above stream, slope < 6 deg);19.6762;34.8276
+Slopes of 6 deg or more;61.8511;32.3627

@@ -1,0 +1,443 @@
+﻿Part;Theme;Name;Date;Format;Projection;Resolution;Size;Bands or layers;File size (MB);Source;Licence;Path
+Detection;Archaeological Detection;Ditch Sites Inventory without position;;CSV;;;;;0.0022;Authors;;01_DETECTION/Archaeological_Detection/41_Ditch_Sites_Inventory_without_position.csv
+Detection;Classifications;Landsat 1985-03-08 LULC;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_1985-03-08_LULC.qml
+Detection;Classifications;Landsat 1985-03-08 LULC;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.85;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_1985-03-08_LULC.tif
+Detection;Classifications;Landsat 2006-05-21 LULC;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_2006-05-21_LULC.qml
+Detection;Classifications;Landsat 2006-05-21 LULC;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.05;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_2006-05-21_LULC.tif
+Detection;Classifications;Landsat 2026-05-20 LULC;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_2026-05-20_LULC.qml
+Detection;Classifications;Landsat 2026-05-20 LULC;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.93;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Final_Land_Cover/15_Landsat_2026-05-20_LULC.tif
+Detection;Classifications;Landsat 1985-03-08 KNN;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_1985-03-08_KNN.qml
+Detection;Classifications;Landsat 1985-03-08 KNN;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.06;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_1985-03-08_KNN.tif
+Detection;Classifications;Landsat 2006-05-21 KNN;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_2006-05-21_KNN.qml
+Detection;Classifications;Landsat 2006-05-21 KNN;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.44;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_2006-05-21_KNN.tif
+Detection;Classifications;Landsat 2026-05-20 KNN;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_2026-05-20_KNN.qml
+Detection;Classifications;Landsat 2026-05-20 KNN;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.41;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/KNN/10_Landsat_2026-05-20_KNN.tif
+Detection;Classifications;Landsat 1985-03-08 MLP;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_1985-03-08_MLP.qml
+Detection;Classifications;Landsat 1985-03-08 MLP;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.00;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_1985-03-08_MLP.tif
+Detection;Classifications;Landsat 1985-03-08 MLP confidence;1985-03-08;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_1985-03-08_MLP_confidence.qml
+Detection;Classifications;Landsat 1985-03-08 MLP confidence;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;4.66;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_1985-03-08_MLP_confidence.tif
+Detection;Classifications;Landsat 2006-05-21 MLP;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2006-05-21_MLP.qml
+Detection;Classifications;Landsat 2006-05-21 MLP;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.23;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2006-05-21_MLP.tif
+Detection;Classifications;Landsat 2006-05-21 MLP confidence;2006-05-21;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2006-05-21_MLP_confidence.qml
+Detection;Classifications;Landsat 2006-05-21 MLP confidence;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.37;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2006-05-21_MLP_confidence.tif
+Detection;Classifications;Landsat 2026-05-20 MLP;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2026-05-20_MLP.qml
+Detection;Classifications;Landsat 2026-05-20 MLP;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.07;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2026-05-20_MLP.tif
+Detection;Classifications;Landsat 2026-05-20 MLP confidence;2026-05-20;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2026-05-20_MLP_confidence.qml
+Detection;Classifications;Landsat 2026-05-20 MLP confidence;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.08;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/MLP/10_Landsat_2026-05-20_MLP_confidence.tif
+Detection;Classifications;Landsat 1985-03-08 Random Forest;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_1985-03-08_Random_Forest.qml
+Detection;Classifications;Landsat 1985-03-08 Random Forest;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.93;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_1985-03-08_Random_Forest.tif
+Detection;Classifications;Landsat 1985-03-08 Random Forest confidence;1985-03-08;QGIS style;;;;;0.0084;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_1985-03-08_Random_Forest_confidence.qml
+Detection;Classifications;Landsat 1985-03-08 Random Forest confidence;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.16;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_1985-03-08_Random_Forest_confidence.tif
+Detection;Classifications;Landsat 2006-05-21 Random Forest;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2006-05-21_Random_Forest.qml
+Detection;Classifications;Landsat 2006-05-21 Random Forest;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.43;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2006-05-21_Random_Forest.tif
+Detection;Classifications;Landsat 2006-05-21 Random Forest confidence;2006-05-21;QGIS style;;;;;0.0084;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2006-05-21_Random_Forest_confidence.qml
+Detection;Classifications;Landsat 2006-05-21 Random Forest confidence;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.77;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2006-05-21_Random_Forest_confidence.tif
+Detection;Classifications;Landsat 2026-05-20 Random Forest;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2026-05-20_Random_Forest.qml
+Detection;Classifications;Landsat 2026-05-20 Random Forest;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.15;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2026-05-20_Random_Forest.tif
+Detection;Classifications;Landsat 2026-05-20 Random Forest confidence;2026-05-20;QGIS style;;;;;0.0084;Authors;;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2026-05-20_Random_Forest_confidence.qml
+Detection;Classifications;Landsat 2026-05-20 Random Forest confidence;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.64;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/Random_Forest/10_Landsat_2026-05-20_Random_Forest_confidence.tif
+Detection;Classifications;Landsat 1985-03-08 SOM;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_1985-03-08_SOM.qml
+Detection;Classifications;Landsat 1985-03-08 SOM;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.45;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_1985-03-08_SOM.tif
+Detection;Classifications;Landsat 2006-05-21 SOM;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_2006-05-21_SOM.qml
+Detection;Classifications;Landsat 2006-05-21 SOM;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.92;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_2006-05-21_SOM.tif
+Detection;Classifications;Landsat 2026-05-20 SOM;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_2026-05-20_SOM.qml
+Detection;Classifications;Landsat 2026-05-20 SOM;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.68;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SOM/10_Landsat_2026-05-20_SOM.tif
+Detection;Classifications;Landsat 1985-03-08 SVM;1985-03-08;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_1985-03-08_SVM.qml
+Detection;Classifications;Landsat 1985-03-08 SVM;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.97;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_1985-03-08_SVM.tif
+Detection;Classifications;Landsat 2006-05-21 SVM;2006-05-21;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_2006-05-21_SVM.qml
+Detection;Classifications;Landsat 2006-05-21 SVM;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.30;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_2006-05-21_SVM.tif
+Detection;Classifications;Landsat 2026-05-20 SVM;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_2026-05-20_SVM.qml
+Detection;Classifications;Landsat 2026-05-20 SVM;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.06;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Supervised/SVM/10_Landsat_2026-05-20_SVM.tif
+Detection;Classifications;ISODATA Cluster Description target8;;CSV;;;;;0.0045;Authors;;01_DETECTION/Classifications/Unsupervised/09_ISODATA_Cluster_Description_target8.csv
+Detection;Classifications;ISODATA Cluster Groups;;CSV;;;;;0.0057;Authors;;01_DETECTION/Classifications/Unsupervised/09_ISODATA_Cluster_Groups.csv
+Detection;Classifications;ISODATA Groups Summary;;CSV;;;;;0.0010;Authors;;01_DETECTION/Classifications/Unsupervised/09_ISODATA_Groups_Summary.csv
+Detection;Classifications;ISODATA Runs;;CSV;;;;;0.0008;Authors;;01_DETECTION/Classifications/Unsupervised/09_ISODATA_Runs.csv
+Detection;Classifications;ISODATA Tuning;;CSV;;;;;0.0050;Authors;;01_DETECTION/Classifications/Unsupervised/09_ISODATA_Tuning.csv
+Detection;Classifications;Cluster Interpretation;;CSV;;;;;0.01;Authors;;01_DETECTION/Classifications/Unsupervised/09e_Cluster_Interpretation.csv
+Detection;Classifications;KMeans Choice of K;;CSV;;;;;0.0008;Authors;;01_DETECTION/Classifications/Unsupervised/09e_KMeans_Choice_of_K.csv
+Detection;Classifications;Unsupervised Comparison;;CSV;;;;;0.0016;Authors;;01_DETECTION/Classifications/Unsupervised/09e_Unsupervised_Comparison.csv
+Detection;Classifications;Landsat 1985-03-08 ISODATA 5groups;1985-03-08;QGIS style;;;;;0.0078;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_5groups.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA 5groups;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.46;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_5groups.tif
+Detection;Classifications;Landsat 1985-03-08 ISODATA target12;1985-03-08;QGIS style;;;;;0.0081;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target12.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA target12;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.87;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target12.tif
+Detection;Classifications;Landsat 1985-03-08 ISODATA target16;1985-03-08;QGIS style;;;;;0.0083;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target16.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA target16;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.13;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target16.tif
+Detection;Classifications;Landsat 1985-03-08 ISODATA target20;1985-03-08;QGIS style;;;;;0.0085;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target20.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA target20;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.30;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target20.tif
+Detection;Classifications;Landsat 1985-03-08 ISODATA target8;1985-03-08;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target8.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA target8;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.73;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_1985-03-08_ISODATA_target8.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA 5groups;2006-05-21;QGIS style;;;;;0.0078;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_5groups.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA 5groups;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.51;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_5groups.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA target12;2006-05-21;QGIS style;;;;;0.0082;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target12.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA target12;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.98;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target12.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA target16;2006-05-21;QGIS style;;;;;0.0085;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target16.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA target16;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.25;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target16.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA target20;2006-05-21;QGIS style;;;;;0.0083;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target20.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA target20;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.22;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target20.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA target8;2006-05-21;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target8.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA target8;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.77;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2006-05-21_ISODATA_target8.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA 5groups;2026-05-20;QGIS style;;;;;0.0077;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_5groups.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA 5groups;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.34;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_5groups.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA target12;2026-05-20;QGIS style;;;;;0.0081;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target12.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA target12;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.02;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target12.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA target16;2026-05-20;QGIS style;;;;;0.0082;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target16.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA target16;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.18;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target16.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA target20;2026-05-20;QGIS style;;;;;0.0085;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target20.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA target20;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target20.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA target8;2026-05-20;QGIS style;;;;;0.0079;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target8.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA target8;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.72;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09_Landsat_2026-05-20_ISODATA_target8.tif
+Detection;Classifications;Landsat 1985-03-08 ISODATA 6classes;1985-03-08;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_1985-03-08_ISODATA_6classes.qml
+Detection;Classifications;Landsat 1985-03-08 ISODATA 6classes;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.57;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_1985-03-08_ISODATA_6classes.tif
+Detection;Classifications;Landsat 2006-05-21 ISODATA 6classes;2006-05-21;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_2006-05-21_ISODATA_6classes.qml
+Detection;Classifications;Landsat 2006-05-21 ISODATA 6classes;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.12;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_2006-05-21_ISODATA_6classes.tif
+Detection;Classifications;Landsat 2026-05-20 ISODATA 6classes;2026-05-20;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_2026-05-20_ISODATA_6classes.qml
+Detection;Classifications;Landsat 2026-05-20 ISODATA 6classes;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.70;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/ISODATA/09e_Landsat_2026-05-20_ISODATA_6classes.tif
+Detection;Classifications;Landsat 1985-03-08 KMeans 6classes;1985-03-08;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_1985-03-08_KMeans_6classes.qml
+Detection;Classifications;Landsat 1985-03-08 KMeans 6classes;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.59;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_1985-03-08_KMeans_6classes.tif
+Detection;Classifications;Landsat 1985-03-08 KMeans clusters;1985-03-08;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_1985-03-08_KMeans_clusters.qml
+Detection;Classifications;Landsat 1985-03-08 KMeans clusters;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.74;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_1985-03-08_KMeans_clusters.tif
+Detection;Classifications;Landsat 2006-05-21 KMeans 6classes;2006-05-21;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2006-05-21_KMeans_6classes.qml
+Detection;Classifications;Landsat 2006-05-21 KMeans 6classes;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.67;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2006-05-21_KMeans_6classes.tif
+Detection;Classifications;Landsat 2006-05-21 KMeans clusters;2006-05-21;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2006-05-21_KMeans_clusters.qml
+Detection;Classifications;Landsat 2006-05-21 KMeans clusters;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.78;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2006-05-21_KMeans_clusters.tif
+Detection;Classifications;Landsat 2026-05-20 KMeans 6classes;2026-05-20;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2026-05-20_KMeans_6classes.qml
+Detection;Classifications;Landsat 2026-05-20 KMeans 6classes;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2026-05-20_KMeans_6classes.tif
+Detection;Classifications;Landsat 2026-05-20 KMeans clusters;2026-05-20;QGIS style;;;;;0.0079;Authors;;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2026-05-20_KMeans_clusters.qml
+Detection;Classifications;Landsat 2026-05-20 KMeans clusters;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.70;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/KMeans/09e_Landsat_2026-05-20_KMeans_clusters.tif
+Detection;Classifications;Landsat 1985-03-08 SOM 6classes;1985-03-08;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_1985-03-08_SOM_6classes.qml
+Detection;Classifications;Landsat 1985-03-08 SOM 6classes;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.17;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_1985-03-08_SOM_6classes.tif
+Detection;Classifications;Landsat 1985-03-08 SOM clusters;1985-03-08;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_1985-03-08_SOM_clusters.qml
+Detection;Classifications;Landsat 1985-03-08 SOM clusters;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.97;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_1985-03-08_SOM_clusters.tif
+Detection;Classifications;Landsat 2006-05-21 SOM 6classes;2006-05-21;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2006-05-21_SOM_6classes.qml
+Detection;Classifications;Landsat 2006-05-21 SOM 6classes;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.74;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2006-05-21_SOM_6classes.tif
+Detection;Classifications;Landsat 2006-05-21 SOM clusters;2006-05-21;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2006-05-21_SOM_clusters.qml
+Detection;Classifications;Landsat 2006-05-21 SOM clusters;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.96;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2006-05-21_SOM_clusters.tif
+Detection;Classifications;Landsat 2026-05-20 SOM 6classes;2026-05-20;QGIS style;;;;;0.0075;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2026-05-20_SOM_6classes.qml
+Detection;Classifications;Landsat 2026-05-20 SOM 6classes;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;2.06;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2026-05-20_SOM_6classes.tif
+Detection;Classifications;Landsat 2026-05-20 SOM clusters;2026-05-20;QGIS style;;;;;0.0080;Authors;;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2026-05-20_SOM_clusters.qml
+Detection;Classifications;Landsat 2026-05-20 SOM clusters;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;3.03;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Classifications/Unsupervised/SOM_Unsupervised/09e_Landsat_2026-05-20_SOM_clusters.tif
+Detection;PCA MNF;PCA MNF Components;;CSV;;;;;0.0032;Authors;;01_DETECTION/PCA_MNF/03_04_PCA_MNF_Components.csv
+Detection;PCA MNF;PCA MNF Loadings;;CSV;;;;;0.0093;Authors;;01_DETECTION/PCA_MNF/03_04_PCA_MNF_Loadings.csv
+Detection;PCA MNF;Landsat 1985-03-08 MNF 6components;1985-03-08;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/MNF/04_Landsat_1985-03-08_MNF_6components.qml
+Detection;PCA MNF;Landsat 1985-03-08 MNF 6components;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;56.44;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/MNF/04_Landsat_1985-03-08_MNF_6components.tif
+Detection;PCA MNF;Landsat 2006-05-21 MNF 6components;2006-05-21;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/MNF/04_Landsat_2006-05-21_MNF_6components.qml
+Detection;PCA MNF;Landsat 2006-05-21 MNF 6components;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;56.41;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/MNF/04_Landsat_2006-05-21_MNF_6components.tif
+Detection;PCA MNF;Landsat 2026-05-20 MNF 6components;2026-05-20;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/MNF/04_Landsat_2026-05-20_MNF_6components.qml
+Detection;PCA MNF;Landsat 2026-05-20 MNF 6components;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;55.36;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/MNF/04_Landsat_2026-05-20_MNF_6components.tif
+Detection;PCA MNF;Landsat 1985-03-08 PCA 6components;1985-03-08;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/PCA/03_Landsat_1985-03-08_PCA_6components.qml
+Detection;PCA MNF;Landsat 1985-03-08 PCA 6components;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;56.50;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/PCA/03_Landsat_1985-03-08_PCA_6components.tif
+Detection;PCA MNF;Landsat 2006-05-21 PCA 6components;2006-05-21;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/PCA/03_Landsat_2006-05-21_PCA_6components.qml
+Detection;PCA MNF;Landsat 2006-05-21 PCA 6components;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;56.58;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/PCA/03_Landsat_2006-05-21_PCA_6components.tif
+Detection;PCA MNF;Landsat 2026-05-20 PCA 6components;2026-05-20;QGIS style;;;;;0.0079;Authors;;01_DETECTION/PCA_MNF/PCA/03_Landsat_2026-05-20_PCA_6components.qml
+Detection;PCA MNF;Landsat 2026-05-20 PCA 6components;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;55.51;Landsat 5 and 9, USGS;Public domain;01_DETECTION/PCA_MNF/PCA/03_Landsat_2026-05-20_PCA_6components.tif
+Detection;Processing Parameters;landsat preprocessing;;JSON;;;;;0.0080;Authors;;01_DETECTION/Processing_Parameters/01_landsat_preprocessing.json
+Detection;Processing Parameters;pca mnf;;JSON;;;;;0.0026;Authors;;01_DETECTION/Processing_Parameters/03_04_pca_mnf.json
+Detection;Processing Parameters;spectral indices;;JSON;;;;;0.0002;Authors;;01_DETECTION/Processing_Parameters/05_spectral_indices.json
+Detection;Processing Parameters;sampling design;;JSON;;;;;0.0009;Authors;;01_DETECTION/Processing_Parameters/08_sampling_design.json
+Detection;Processing Parameters;isodata;;JSON;;;;;0.02;Authors;;01_DETECTION/Processing_Parameters/09_isodata.json
+Detection;Processing Parameters;isodata grouping;;JSON;;;;;0.0003;Authors;;01_DETECTION/Processing_Parameters/09d_isodata_grouping.json
+Detection;Processing Parameters;unsupervised;;JSON;;;;;0.0038;Authors;;01_DETECTION/Processing_Parameters/09e_unsupervised.json
+Detection;Processing Parameters;dem osm sources;;JSON;;;;;0.0023;Authors;;01_DETECTION/Processing_Parameters/21c_dem_osm_sources.json
+Detection;Processing Parameters;pleiades;;JSON;;;;;0.0011;Authors;;01_DETECTION/Processing_Parameters/25_pleiades.json
+Detection;Processing Parameters;Archaeological Detection Parameters;;CSV;;;;;0.01;Authors;;01_DETECTION/Processing_Parameters/Archaeological_Detection_Parameters.csv
+Detection;Processing Parameters;Classification Parameters;;CSV;;;;;0.07;Authors;;01_DETECTION/Processing_Parameters/Classification_Parameters.csv
+Detection;Processing Parameters;PCA MNF Parameters;;CSV;;;;;0.0090;Authors;;01_DETECTION/Processing_Parameters/PCA_MNF_Parameters.csv
+Detection;Processing Parameters;Preprocessing Parameters;;CSV;;;;;0.0051;Authors;;01_DETECTION/Processing_Parameters/Preprocessing_Parameters.csv
+Detection;Processing Parameters;Spectral Indices Parameters;;CSV;;;;;0.04;Authors;;01_DETECTION/Processing_Parameters/Spectral_Indices_Parameters.csv
+Detection;Relief and Water Access;Terrain Distance Statistics;;CSV;;;;;0.0012;Authors;;01_DETECTION/Relief_and_Water_Access/21_Terrain_Distance_Statistics.csv
+Detection;Relief and Water Access;Terrain Separability Test;;CSV;;;;;0.0009;Authors;;01_DETECTION/Relief_and_Water_Access/21_Terrain_Separability_Test.csv
+Detection;Relief and Water Access;Copernicus DSM COG 10 S19 00 E047 00 DEM clip;;GeoTIFF;EPSG:4326;31 m (1 arc-seconds);2078 x 1311 pixels;1;6.25;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Copernicus_DEM/Copernicus_DSM_COG_10_S19_00_E047_00_DEM_clip.tif
+Detection;Relief and Water Access;Copernicus DSM COG 10 S20 00 E047 00 DEM clip;;GeoTIFF;EPSG:4326;31 m (1 arc-seconds);2078 x 667 pixels;1;3.23;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Copernicus_DEM/Copernicus_DSM_COG_10_S20_00_E047_00_DEM_clip.tif
+Detection;Relief and Water Access;Distance All Roads 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;3.34;© OpenStreetMap contributors;ODbL;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_All_Roads_30m.tif
+Detection;Relief and Water Access;Distance DEM Streams 30m;;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_DEM_Streams_30m.qml
+Detection;Relief and Water Access;Distance DEM Streams 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;3.09;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_DEM_Streams_30m.tif
+Detection;Relief and Water Access;Distance Main Roads 30m;;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Main_Roads_30m.qml
+Detection;Relief and Water Access;Distance Main Roads 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;2.78;© OpenStreetMap contributors;ODbL;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Main_Roads_30m.tif
+Detection;Relief and Water Access;Distance Urban Centres 30m;;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Urban_Centres_30m.qml
+Detection;Relief and Water Access;Distance Urban Centres 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;1.14;© OpenStreetMap contributors;ODbL;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Urban_Centres_30m.tif
+Detection;Relief and Water Access;Distance Water 30m;;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Water_30m.qml
+Detection;Relief and Water Access;Distance Water 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;3.21;© OpenStreetMap contributors;ODbL;01_DETECTION/Relief_and_Water_Access/Distances/21_Distance_Water_30m.tif
+Detection;Relief and Water Access;Aspect 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.42;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Aspect_30m.tif
+Detection;Relief and Water Access;Elevation 30m;;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Relief_and_Water_Access/Topography/21_Elevation_30m.qml
+Detection;Relief and Water Access;Elevation 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;4.67;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Elevation_30m.tif
+Detection;Relief and Water Access;Flow Direction 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;2.14;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Flow_Direction_30m.tif
+Detection;Relief and Water Access;Height Above Nearest Stream 30m;;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Relief_and_Water_Access/Topography/21_Height_Above_Nearest_Stream_30m.qml
+Detection;Relief and Water Access;Height Above Nearest Stream 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.57;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Height_Above_Nearest_Stream_30m.tif
+Detection;Relief and Water Access;Hillshade 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;2.91;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Hillshade_30m.tif
+Detection;Relief and Water Access;Log10 Flow Accumulation 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.70;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Log10_Flow_Accumulation_30m.tif
+Detection;Relief and Water Access;Profile Curvature 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;10.12;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Profile_Curvature_30m.tif
+Detection;Relief and Water Access;Slope 30m;;QGIS style;;;;;0.0086;Authors;;01_DETECTION/Relief_and_Water_Access/Topography/21_Slope_30m.qml
+Detection;Relief and Water Access;Slope 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.73;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Slope_30m.tif
+Detection;Relief and Water Access;Tangential Curvature 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;10.20;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Tangential_Curvature_30m.tif
+Detection;Relief and Water Access;Topographic Position Index 1km 30m;;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Relief_and_Water_Access/Topography/21_Topographic_Position_Index_1km_30m.qml
+Detection;Relief and Water Access;Topographic Position Index 1km 30m;;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.92;Copernicus DEM GLO-30;Free use with credit;01_DETECTION/Relief_and_Water_Access/Topography/21_Topographic_Position_Index_1km_30m.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 Agriculture;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Agriculture.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 Agriculture;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;7.94;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Agriculture.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 Color Infrared;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Color_Infrared.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 Color Infrared;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;6.92;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Color_Infrared.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 Natural Color;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Natural_Color.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 Natural Color;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;6.35;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Natural_Color.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 SWIR2 NIR Green;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_SWIR2_NIR_Green.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 SWIR2 NIR Green;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;7.13;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_SWIR2_NIR_Green.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 SWIR NIR Red;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_SWIR_NIR_Red.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 SWIR NIR Red;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;8.07;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_SWIR_NIR_Red.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 Urban Composite;1985-03-08;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Urban_Composite.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 Urban Composite;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;7.83;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_1985-03-08_Urban_Composite.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 Agriculture;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Agriculture.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 Agriculture;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;7.87;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Agriculture.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 Color Infrared;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Color_Infrared.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 Color Infrared;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;6.90;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Color_Infrared.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 Natural Color;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Natural_Color.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 Natural Color;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;6.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Natural_Color.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 SWIR2 NIR Green;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_SWIR2_NIR_Green.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 SWIR2 NIR Green;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;7.20;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_SWIR2_NIR_Green.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 SWIR NIR Red;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_SWIR_NIR_Red.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 SWIR NIR Red;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;8.11;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_SWIR_NIR_Red.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 Urban Composite;2006-05-21;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Urban_Composite.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 Urban Composite;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;8.14;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2006-05-21_Urban_Composite.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 Agriculture;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Agriculture.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 Agriculture;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.35;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Agriculture.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 Color Infrared;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Color_Infrared.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 Color Infrared;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Color_Infrared.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 Natural Color;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Natural_Color.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 Natural Color;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.41;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Natural_Color.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 SWIR2 NIR Green;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_SWIR2_NIR_Green.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 SWIR2 NIR Green;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_SWIR2_NIR_Green.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 SWIR NIR Red;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_SWIR_NIR_Red.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 SWIR NIR Red;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.38;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_SWIR_NIR_Red.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 Urban Composite;2026-05-20;QGIS style;;;;;0.0072;Authors;;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Urban_Composite.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 Urban Composite;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;3;10.43;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Colour_Composites/02_Landsat_2026-05-20_Urban_Composite.tif
+Detection;Satellite Imagery;LC09 L2SP 159073 20260520 20260521 02 T1 MTL;;Text;;;;;0.02;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LC09_L2SP_159073_20260520_20260521_02_T1_MTL.txt
+Detection;Satellite Imagery;LC09 L2SP 159073 20260520 20260521 02 T1 QA RADSAT;2026-05-20;GeoTIFF;EPSG:32638;30 m;7711 x 7811 pixels;1;0.23;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LC09_L2SP_159073_20260520_20260521_02_T1_QA_RADSAT.TIF
+Detection;Satellite Imagery;LT05 L2SP 159073 19850308 20200918 02 T1 MTL;;Text;;;;;0.01;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LT05_L2SP_159073_19850308_20200918_02_T1_MTL.txt
+Detection;Satellite Imagery;LT05 L2SP 159073 19850308 20200918 02 T1 QA RADSAT;1985-03-08;GeoTIFF;EPSG:32638;30 m;7861 x 7001 pixels;1;0.23;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LT05_L2SP_159073_19850308_20200918_02_T1_QA_RADSAT.TIF
+Detection;Satellite Imagery;LT05 L2SP 159073 20060521 20200901 02 T1 MTL;;Text;;;;;0.01;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LT05_L2SP_159073_20060521_20200901_02_T1_MTL.txt
+Detection;Satellite Imagery;LT05 L2SP 159073 20060521 20200901 02 T1 QA RADSAT;2006-05-21;GeoTIFF;EPSG:32638;30 m;8011 x 7051 pixels;1;0.22;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/LT05_L2SP_159073_20060521_20200901_02_T1_QA_RADSAT.TIF
+Detection;Satellite Imagery;Landsat download links;;CSV;;;;;0.0079;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Metadata_and_Quality/Landsat_download_links.csv
+Detection;Satellite Imagery;Landsat 1985-03-08 SR 6bands 30m;1985-03-08;QGIS style;;;;;0.0078;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_1985-03-08_SR_6bands_30m.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 SR 6bands 30m;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;36.61;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_1985-03-08_SR_6bands_30m.tif
+Detection;Satellite Imagery;Landsat 1985-03-08 Validity;1985-03-08;QGIS style;;;;;0.0074;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_1985-03-08_Validity.qml
+Detection;Satellite Imagery;Landsat 1985-03-08 Validity;1985-03-08;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.02;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_1985-03-08_Validity.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 SR 6bands 30m;2006-05-21;QGIS style;;;;;0.0078;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2006-05-21_SR_6bands_30m.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 SR 6bands 30m;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;37.40;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2006-05-21_SR_6bands_30m.tif
+Detection;Satellite Imagery;Landsat 2006-05-21 Validity;2006-05-21;QGIS style;;;;;0.0074;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2006-05-21_Validity.qml
+Detection;Satellite Imagery;Landsat 2006-05-21 Validity;2006-05-21;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.02;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2006-05-21_Validity.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 SR 6bands 30m;2026-05-20;QGIS style;;;;;0.0078;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2026-05-20_SR_6bands_30m.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 SR 6bands 30m;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;6;43.73;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2026-05-20_SR_6bands_30m.tif
+Detection;Satellite Imagery;Landsat 2026-05-20 Validity;2026-05-20;QGIS style;;;;;0.0074;Authors;;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2026-05-20_Validity.qml
+Detection;Satellite Imagery;Landsat 2026-05-20 Validity;2026-05-20;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.03;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Satellite_Imagery/Landsat_Surface_Reflectance/01_Landsat_2026-05-20_Validity.tif
+Detection;Spectral Indices;Landsat 1985-03-08 BSI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_BSI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 BSI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.10;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_BSI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 IBI;1985-03-08;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_IBI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 IBI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.92;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_IBI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 MNDWI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_MNDWI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 MNDWI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.13;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_MNDWI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 NDBI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDBI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 NDBI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.79;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDBI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 NDMI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDMI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 NDMI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.79;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDMI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 NDVI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDVI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 NDVI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.20;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDVI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 NDWI;1985-03-08;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDWI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 NDWI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;6.62;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_NDWI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 SAVI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_SAVI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 SAVI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.01;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_SAVI.tif
+Detection;Spectral Indices;Landsat 1985-03-08 UI;1985-03-08;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_UI.qml
+Detection;Spectral Indices;Landsat 1985-03-08 UI;1985-03-08;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.64;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_1985-03-08_UI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 BSI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_BSI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 BSI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.78;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_BSI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 IBI;2006-05-21;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_IBI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 IBI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.03;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_IBI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 MNDWI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_MNDWI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 MNDWI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.08;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_MNDWI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 NDBI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDBI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 NDBI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.11;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDBI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 NDMI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDMI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 NDMI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.11;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDMI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 NDVI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDVI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 NDVI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.39;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDVI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 NDWI;2006-05-21;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDWI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 NDWI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.21;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_NDWI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 SAVI;2006-05-21;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_SAVI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 SAVI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.07;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_SAVI.tif
+Detection;Spectral Indices;Landsat 2006-05-21 UI;2006-05-21;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_UI.qml
+Detection;Spectral Indices;Landsat 2006-05-21 UI;2006-05-21;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;8.16;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2006-05-21_UI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 BSI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_BSI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 BSI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.03;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_BSI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 IBI;2026-05-20;QGIS style;;;;;0.0088;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_IBI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 IBI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.14;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_IBI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 MNDWI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_MNDWI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 MNDWI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.00;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_MNDWI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 NDBI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDBI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 NDBI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.19;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDBI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 NDMI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDMI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 NDMI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;9.19;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDMI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 NDVI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDVI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 NDVI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.57;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDVI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 NDWI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDWI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 NDWI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.10;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_NDWI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 SAVI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_SAVI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 SAVI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.24;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_SAVI.tif
+Detection;Spectral Indices;Landsat 2026-05-20 UI;2026-05-20;QGIS style;;;;;0.0087;Authors;;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_UI.qml
+Detection;Spectral Indices;Landsat 2026-05-20 UI;2026-05-20;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;7.99;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Spectral_Indices/05_Landsat_2026-05-20_UI.tif
+Detection;Spectral Indices;Spectral Indices Statistics;;CSV;;;;;0.0022;Authors;;01_DETECTION/Spectral_Indices/05_Spectral_Indices_Statistics.csv
+Detection;Study Area;Study Area;;GeoPackage;EPSG:32738;Vector;10 features;3;0.15;Results of the authors;;01_DETECTION/Study_Area/Study_Area.gpkg
+Detection;Training Samples;Class Separability JM;;CSV;;;;;0.0020;Authors;;01_DETECTION/Training_Samples/08_Class_Separability_JM.csv
+Detection;Training Samples;Samples For Maps;;GeoPackage;EPSG:32738;Vector;1238 features;3;0.29;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Training_Samples/08_Samples_For_Maps.gpkg
+Detection;Training Samples;Samples For Maps;;QGIS style;;;;;0.04;Authors;;01_DETECTION/Training_Samples/08_Samples_For_Maps.qml
+Detection;Training Samples;Spectral Signatures;;CSV;;;;;0.0013;Authors;;01_DETECTION/Training_Samples/08_Spectral_Signatures.csv
+Detection;Training Samples;Samples;;GeoPackage;EPSG:32738;Vector;1780 features;13;0.75;Landsat 5 and 9, USGS;Public domain;01_DETECTION/Training_Samples/Samples.gpkg
+Detection;Validation;Second reading 40 points 2026;2026;CSV;;;;;0.0010;Authors;;01_DETECTION/Validation/08_Second_reading_40_points_2026.csv
+Detection;Validation;Random Forest Importance;;CSV;;;;;0.0015;Authors;;01_DETECTION/Validation/10_Random_Forest_Importance.csv
+Detection;Validation;Accuracy Comparison;;CSV;;;;;0.0027;Authors;;01_DETECTION/Validation/15_Accuracy_Comparison.csv
+Detection;Validation;Accuracy Per Class;;CSV;;;;;0.0059;Authors;;01_DETECTION/Validation/15_Accuracy_Per_Class.csv
+Detection;Validation;Confusion Matrices;;JSON;;;;;0.02;Authors;;01_DETECTION/Validation/15_Confusion_Matrices.json
+Data analysis;Land Use Changes;Land Cover Areas;;CSV;;;;;0.0013;Authors;;02_DATA_ANALYSIS/Land_Use_Changes/16_Land_Cover_Areas.csv
+Data analysis;Land Use Changes;Land Cover Areas 30km zone;;CSV;;;;;0.0009;Authors;;02_DATA_ANALYSIS/Land_Use_Changes/16_Land_Cover_Areas_30km_zone.csv
+Data analysis;Land Use Changes;Change Gains Losses;;CSV;;;;;0.0019;Authors;;02_DATA_ANALYSIS/Land_Use_Changes/17_Change_Gains_Losses.csv
+Data analysis;Land Use Changes;Major Transitions 2006 2026;2006, 2026;QGIS style;;;;;0.0079;Authors;;02_DATA_ANALYSIS/Land_Use_Changes/18_Major_Transitions_2006_2026.qml
+Data analysis;Land Use Changes;Major Transitions 2006 2026;2006, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.13;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Land_Use_Changes/18_Major_Transitions_2006_2026.tif
+Data analysis;Land Use Changes;Stable Areas 1985 2006 2026;1985, 2006, 2026;QGIS style;;;;;0.0074;Authors;;02_DATA_ANALYSIS/Land_Use_Changes/60_Stable_Areas_1985_2006_2026.qml
+Data analysis;Land Use Changes;Stable Areas 1985 2006 2026;1985, 2006, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;1.32;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Land_Use_Changes/60_Stable_Areas_1985_2006_2026.tif
+Data analysis;Markov CA Markov;Markov Expected Areas;;CSV;;;;;0.0011;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/23_Markov_Expected_Areas.csv
+Data analysis;Markov CA Markov;Markov Probability 2026;2026;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/23_Markov_Probability_2026.csv
+Data analysis;Markov CA Markov;Markov Probability 2046 S1 1985 2026;2046, 1985, 2026;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/23_Markov_Probability_2046_S1_1985_2026.csv
+Data analysis;Markov CA Markov;Markov Probability 2046 S2 2006 2026;2046, 2006, 2026;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/23_Markov_Probability_2046_S2_2006_2026.csv
+Data analysis;Markov CA Markov;CA Markov 2046 S1 1985 2026;2046, 1985, 2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_2046_S1_1985_2026.qml
+Data analysis;Markov CA Markov;CA Markov 2046 S1 1985 2026;2046, 1985, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.22;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_2046_S1_1985_2026.tif
+Data analysis;Markov CA Markov;CA Markov 2046 S2 2006 2026;2046, 2006, 2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_2046_S2_2006_2026.qml
+Data analysis;Markov CA Markov;CA Markov 2046 S2 2006 2026;2046, 2006, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.23;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_2046_S2_2006_2026.tif
+Data analysis;Markov CA Markov;CA Markov Simulated 2026;2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_Simulated_2026.qml
+Data analysis;Markov CA Markov;CA Markov Simulated 2026;2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.25;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24_CA_Markov_Simulated_2026.tif
+Data analysis;Markov CA Markov;Scenarios 2046;2046;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_Scenarios_2046.csv
+Data analysis;Markov CA Markov;Simulation 2026 Errors;2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_Simulation_2026_Errors.qml
+Data analysis;Markov CA Markov;Simulation 2026 Errors;2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.15;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24_Simulation_2026_Errors.tif
+Data analysis;Markov CA Markov;Urban 2046 Scenario Comparison;2046;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urban_2046_Scenario_Comparison.qml
+Data analysis;Markov CA Markov;Urban 2046 Scenario Comparison;2046;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.12;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urban_2046_Scenario_Comparison.tif
+Data analysis;Markov CA Markov;Urbanisation Potential 2026;2026;QGIS style;;;;;0.0086;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urbanisation_Potential_2026.qml
+Data analysis;Markov CA Markov;Urbanisation Potential 2026;2026;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;5.55;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urbanisation_Potential_2026.tif
+Data analysis;Markov CA Markov;Urbanisation Potential 2046;2046;QGIS style;;;;;0.0086;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urbanisation_Potential_2046.qml
+Data analysis;Markov CA Markov;Urbanisation Potential 2046;2046;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;5.36;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;02_DATA_ANALYSIS/Markov_CA_Markov/24_Urbanisation_Potential_2046.tif
+Data analysis;Markov CA Markov;CA Markov 2036 S1 1985 2026;2036, 1985, 2026;QGIS style;;;;;0.0075;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24b_CA_Markov_2036_S1_1985_2026.qml
+Data analysis;Markov CA Markov;CA Markov 2036 S1 1985 2026;2036, 1985, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.25;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24b_CA_Markov_2036_S1_1985_2026.tif
+Data analysis;Markov CA Markov;CA Markov 2036 S2 2006 2026;2036, 2006, 2026;QGIS style;;;;;0.0075;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24b_CA_Markov_2036_S2_2006_2026.qml
+Data analysis;Markov CA Markov;CA Markov 2036 S2 2006 2026;2036, 2006, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.23;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Markov_CA_Markov/24b_CA_Markov_2036_S2_2006_2026.tif
+Data analysis;Markov CA Markov;Scenarios 2036;2036;CSV;;;;;0.0003;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24b_Scenarios_2036.csv
+Data analysis;Markov CA Markov;Urbanisation Potential 2036;2036;QGIS style;;;;;0.0084;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/24b_Urbanisation_Potential_2036.qml
+Data analysis;Markov CA Markov;Urbanisation Potential 2036;2036;GeoTIFF;EPSG:32738;30 m;2000 x 2000 pixels;1;5.36;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;02_DATA_ANALYSIS/Markov_CA_Markov/24b_Urbanisation_Potential_2036.tif
+Data analysis;Markov CA Markov;Simulation 2026 Validation;2026;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Markov_CA_Markov/Validation_2026/24_Simulation_2026_Validation.csv
+Data analysis;OpenStreetMap;OSM 2026;2026;GeoPackage;EPSG:32738;Vector;44289 features;4;30.09;© OpenStreetMap contributors;ODbL;02_DATA_ANALYSIS/OpenStreetMap/OSM_2026.gpkg
+Data analysis;Population;Population By Rice Share;;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Population/20_Population_By_Rice_Share.csv
+Data analysis;Population;Population Correlations;;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Population/20_Population_Correlations.csv
+Data analysis;Population;Population Grid 480m;;GeoPackage;EPSG:32738;Vector;12156 features;1;3.33;WorldPop R2025A;CC BY 4.0;02_DATA_ANALYSIS/Population/20_Population_Grid_480m.gpkg
+Data analysis;Population;Population Grid 480m;;QGIS style;;;;;0.02;Authors;;02_DATA_ANALYSIS/Population/20_Population_Grid_480m.qml
+Data analysis;Population;Population Zones;;CSV;;;;;0.0011;Authors;;02_DATA_ANALYSIS/Population/20_Population_Zones.csv
+Data analysis;Population;mdg pop 2025 CN 100m R2025A v1 clip;2025;GeoTIFF;EPSG:4326;93 m (3 arc-seconds);693 x 659 pixels;1;1.19;WorldPop R2025A;CC BY 4.0;02_DATA_ANALYSIS/Population/mdg_pop_2025_CN_100m_R2025A_v1_clip.tif
+Data analysis;Processing Parameters;worldpop source;;JSON;;;;;0.0003;Authors;;02_DATA_ANALYSIS/Processing_Parameters/20_worldpop_source.json
+Data analysis;Processing Parameters;Markov CA Markov Parameters;;CSV;;;;;0.0086;Authors;;02_DATA_ANALYSIS/Processing_Parameters/Markov_CA_Markov_Parameters.csv
+Data analysis;Processing Parameters;Spatial Analysis Parameters;;CSV;;;;;0.02;Authors;;02_DATA_ANALYSIS/Processing_Parameters/Spatial_Analysis_Parameters.csv
+Data analysis;Spatial Statistics;Correlations;;CSV;;;;;0.0007;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_Correlations.csv
+Data analysis;Spatial Statistics;GWR;;CSV;;;;;0.0007;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_GWR.csv
+Data analysis;Spatial Statistics;Grid 480m;;GeoPackage;EPSG:32738;Vector;12156 features;1;5.06;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;02_DATA_ANALYSIS/Spatial_Statistics/22_Grid_480m.gpkg
+Data analysis;Spatial Statistics;Grid 480m;;QGIS style;;;;;0.03;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_Grid_480m.qml
+Data analysis;Spatial Statistics;Grid Descriptive;;CSV;;;;;0.0008;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_Grid_Descriptive.csv
+Data analysis;Spatial Statistics;Moran;;CSV;;;;;0.0003;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_Moran.csv
+Data analysis;Spatial Statistics;OLS;;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Spatial_Statistics/22_OLS.csv
+Data analysis;Transition Matrices;Transition Area km2 1985-2006;1985, 2006;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Area_km2_1985-2006.csv
+Data analysis;Transition Matrices;Transition Area km2 1985-2026;1985, 2026;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Area_km2_1985-2026.csv
+Data analysis;Transition Matrices;Transition Area km2 2006-2026;2006, 2026;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Area_km2_2006-2026.csv
+Data analysis;Transition Matrices;Transition Counts;;JSON;;;;;0.0010;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Counts.json
+Data analysis;Transition Matrices;Transition Probability 1985-2006;1985, 2006;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Probability_1985-2006.csv
+Data analysis;Transition Matrices;Transition Probability 1985-2026;1985, 2026;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Probability_1985-2026.csv
+Data analysis;Transition Matrices;Transition Probability 2006-2026;2006, 2026;CSV;;;;;0.0004;Authors;;02_DATA_ANALYSIS/Transition_Matrices/18_Transition_Probability_2006-2026.csv
+Data analysis;Urban Expansion;Urban Directions;;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Directions.csv
+Data analysis;Urban Expansion;Urban Expansion 1985 2026;1985, 2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Expansion_1985_2026.qml
+Data analysis;Urban Expansion;Urban Expansion 1985 2026;1985, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.16;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Expansion_1985_2026.tif
+Data analysis;Urban Expansion;Urban Form;;CSV;;;;;0.0006;Authors;;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Form.csv
+Data analysis;Urban Expansion;Urban Temporal RGB 1985 2006 2026;1985, 2006, 2026;QGIS style;;;;;0.0078;Authors;;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Temporal_RGB_1985_2006_2026.qml
+Data analysis;Urban Expansion;Urban Temporal RGB 1985 2006 2026;1985, 2006, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;3;0.28;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Urban_Expansion/17_Urban_Temporal_RGB_1985_2006_2026.tif
+Data analysis;Water and Rice Paddies;Rice Change 1985 2026;1985, 2026;QGIS style;;;;;0.0077;Authors;;02_DATA_ANALYSIS/Water_and_Rice_Paddies/19_Rice_Change_1985_2026.qml
+Data analysis;Water and Rice Paddies;Rice Change 1985 2026;1985, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.22;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Water_and_Rice_Paddies/19_Rice_Change_1985_2026.tif
+Data analysis;Water and Rice Paddies;Rice Conversion By Distance;;CSV;;;;;0.0009;Authors;;02_DATA_ANALYSIS/Water_and_Rice_Paddies/19_Rice_Conversion_By_Distance.csv
+Data analysis;Water and Rice Paddies;Rice Fragmentation Proximity;;CSV;;;;;0.0005;Authors;;02_DATA_ANALYSIS/Water_and_Rice_Paddies/19_Rice_Fragmentation_Proximity.csv
+Data analysis;Water and Rice Paddies;Water Change 1985 2026;1985, 2026;QGIS style;;;;;0.0073;Authors;;02_DATA_ANALYSIS/Water_and_Rice_Paddies/50_Water_Change_1985_2026.qml
+Data analysis;Water and Rice Paddies;Water Change 1985 2026;1985, 2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.06;Landsat 5 and 9, USGS;Public domain;02_DATA_ANALYSIS/Water_and_Rice_Paddies/50_Water_Change_1985_2026.tif
+Data fusion;Heritage Exposure;Exposure Classes;;QGIS style;;;;;0.0077;Authors;;03_DATA_FUSION/Heritage_Exposure/30_Exposure_Classes.qml
+Data fusion;Heritage Exposure;Exposure Classes;;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.15;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;03_DATA_FUSION/Heritage_Exposure/30_Exposure_Classes.tif
+Data fusion;Heritage Exposure;Exposure Index;;QGIS style;;;;;0.0086;Authors;;03_DATA_FUSION/Heritage_Exposure/30_Exposure_Index.qml
+Data fusion;Heritage Exposure;Exposure Index;;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;4.27;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;03_DATA_FUSION/Heritage_Exposure/30_Exposure_Index.tif
+Data fusion;Heritage Exposure;Exposure Index;;CSV;;;;;0.0012;Authors;;03_DATA_FUSION/Heritage_Exposure/41_Exposure_Index.csv
+Data fusion;Heritage Exposure;Land Cover In Buffers;;CSV;;;;;0.01;Authors;;03_DATA_FUSION/Heritage_Exposure/41_Land_Cover_In_Buffers.csv
+Data fusion;Multisource Fusion;Landsat Sentinel2 Comparison;;CSV;;;;;0.0009;Authors;;03_DATA_FUSION/Multisource_Fusion/27_Landsat_Sentinel2_Comparison.csv
+Data fusion;Multisource Fusion;Sentinel2 2026-05-04 MLP 10m;2026-05-04;QGIS style;;;;;0.0077;Authors;;03_DATA_FUSION/Multisource_Fusion/27_Sentinel2_2026-05-04_MLP_10m.qml
+Data fusion;Multisource Fusion;Sentinel2 2026-05-04 MLP 10m;2026-05-04;GeoTIFF;EPSG:32738;10 m;5997 x 4698 pixels;1;2.35;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Multisource_Fusion/27_Sentinel2_2026-05-04_MLP_10m.tif
+Data fusion;Multisource Fusion;Sentinel2 2026-05-04 MLP 30m majority;2026-05-04;QGIS style;;;;;0.0075;Authors;;03_DATA_FUSION/Multisource_Fusion/27_Sentinel2_2026-05-04_MLP_30m_majority.qml
+Data fusion;Multisource Fusion;Sentinel2 2026-05-04 MLP 30m majority;2026-05-04;GeoTIFF;EPSG:32738;30 m;1999 x 1566 pixels;1;0.44;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Multisource_Fusion/27_Sentinel2_2026-05-04_MLP_30m_majority.tif
+Data fusion;Optical Radar Fusion;Sentinel1 2016 VV VH dB Lee5 10m;2016-05-10;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel1_2016_VV_VH_dB_Lee5_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel1 2016 VV VH dB Lee5 10m;2016-05-10;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;44.14;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel1_2016_VV_VH_dB_Lee5_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel1 2026 VV VH dB Lee5 10m;2026-05-06;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel1_2026_VV_VH_dB_Lee5_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel1 2026 VV VH dB Lee5 10m;2026-05-06;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;44.42;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel1_2026_VV_VH_dB_Lee5_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel2 2016 B02 B03 B04 B08 10m;2016-04-26;QGIS style;;;;;0.0077;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel2_2016_B02_B03_B04_B08_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel2 2016 B02 B03 B04 B08 10m;2016-04-26;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;4;65.48;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel2_2016_B02_B03_B04_B08_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel2 2026 B02 B03 B04 B08 10m;2026-05-04;QGIS style;;;;;0.0077;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel2_2026_B02_B03_B04_B08_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel2 2026 B02 B03 B04 B08 10m;2026-05-04;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;4;65.44;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel2_2026_B02_B03_B04_B08_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel 2016 PCA S2 10m;2016-04-26;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2016_PCA_S2_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel 2016 PCA S2 10m;2016-04-26;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;59.90;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2016_PCA_S2_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel 2016 PCA S2 S1 10m;2016-04-26 and 2016-05-10;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2016_PCA_S2_S1_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel 2016 PCA S2 S1 10m;2016-04-26 and 2016-05-10;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;58.50;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2016_PCA_S2_S1_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel 2026 PCA S2 10m;2026-05-04;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2026_PCA_S2_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel 2026 PCA S2 10m;2026-05-04;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;59.97;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2026_PCA_S2_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel 2026 PCA S2 S1 10m;2026-05-04 and 2026-05-06;QGIS style;;;;;0.0079;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2026_PCA_S2_S1_10m.qml
+Data fusion;Optical Radar Fusion;Sentinel 2026 PCA S2 S1 10m;2026-05-04 and 2026-05-06;GeoTIFF;EPSG:32738;10 m;3503 x 2652 pixels;3;58.67;Contains modified Copernicus Sentinel data;Free use with credit;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_2026_PCA_S2_S1_10m.tif
+Data fusion;Optical Radar Fusion;Sentinel Correlations 10m;;CSV;;;;;0.0006;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_Correlations_10m.csv
+Data fusion;Optical Radar Fusion;Sentinel PCA 10m;;CSV;;;;;0.0016;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_PCA_10m.csv
+Data fusion;Optical Radar Fusion;Sentinel S1 Benefit 10m;;CSV;;;;;0.0002;Authors;;03_DATA_FUSION/Optical_Radar_Fusion/35_Sentinel_S1_Benefit_10m.csv
+Data fusion;Processing Parameters;sources;;JSON;;;;;0.0081;Authors;;03_DATA_FUSION/Processing_Parameters/35a_sources.json
+Data fusion;Processing Parameters;Data Fusion Parameters;;CSV;;;;;0.01;Authors;;03_DATA_FUSION/Processing_Parameters/Data_Fusion_Parameters.csv
+Data fusion;Synthesis Maps;Synthesis Urban Rice Water 30m;;QGIS style;;;;;0.0076;Authors;;03_DATA_FUSION/Synthesis_Maps/44_Synthesis_Urban_Rice_Water_30m.qml
+Data fusion;Synthesis Maps;Synthesis Urban Rice Water 30m;;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.31;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;03_DATA_FUSION/Synthesis_Maps/44_Synthesis_Urban_Rice_Water_30m.tif
+Data fusion;Territorial Analysis;Territorial Units;;CSV;;;;;0.0008;Authors;;03_DATA_FUSION/Territorial_Analysis/29_Territorial_Units.csv
+Data fusion;Territorial Analysis;Territorial Units 2026;2026;QGIS style;;;;;0.0077;Authors;;03_DATA_FUSION/Territorial_Analysis/29_Territorial_Units_2026.qml
+Data fusion;Territorial Analysis;Territorial Units 2026;2026;GeoTIFF;EPSG:32738;30 m;3066 x 3080 pixels;1;0.44;Landsat (USGS), Copernicus DEM, OpenStreetMap;Free use with credit, ODbL;03_DATA_FUSION/Territorial_Analysis/29_Territorial_Units_2026.tif
+All parts;Processing Scripts;download landsat;;Python script;;;;;0.0027;Authors;;Processing_Scripts/00b_download_landsat.py
+All parts;Processing Scripts;landsat preprocessing;;Python script;;;;;0.0063;Authors;;Processing_Scripts/01_landsat_preprocessing.py
+All parts;Processing Scripts;color composites;;Python script;;;;;0.0026;Authors;;Processing_Scripts/02_color_composites.py
+All parts;Processing Scripts;pca mnf;;Python script;;;;;0.0070;Authors;;Processing_Scripts/03_04_pca_mnf.py
+All parts;Processing Scripts;spectral indices;;Python script;;;;;0.0038;Authors;;Processing_Scripts/05_spectral_indices.py
+All parts;Processing Scripts;load layers qgis;;Python script;;;;;0.0039;Authors;;Processing_Scripts/05b_load_layers_qgis.py
+All parts;Processing Scripts;sampling design;;Python script;;;;;0.0033;Authors;;Processing_Scripts/08_sampling_design.py
+All parts;Processing Scripts;sampling layers qgis;;Python script;;;;;0.0025;Authors;;Processing_Scripts/08b_sampling_layers_qgis.py
+All parts;Processing Scripts;make chips;;Python script;;;;;0.0050;Authors;;Processing_Scripts/08c_make_chips.py
+All parts;Processing Scripts;water candidates;;Python script;;;;;0.0047;Authors;;Processing_Scripts/08d_water_candidates.py
+All parts;Processing Scripts;built bare candidates;;Python script;;;;;0.0051;Authors;;Processing_Scripts/08e_built_bare_candidates.py
+All parts;Processing Scripts;photo interpretation;;Python script;;;;;0.0038;Authors;;Processing_Scripts/08f_photo_interpretation.py
+All parts;Processing Scripts;isodata;;Python script;;;;;0.0053;Authors;;Processing_Scripts/09_isodata.py
+All parts;Processing Scripts;isodata tuning;;Python script;;;;;0.0019;Authors;;Processing_Scripts/09a_isodata_tuning.py
+All parts;Processing Scripts;cluster description;;Python script;;;;;0.0021;Authors;;Processing_Scripts/09c_cluster_description.py
+All parts;Processing Scripts;isodata grouping;;Python script;;;;;0.0025;Authors;;Processing_Scripts/09d_isodata_grouping.py
+All parts;Processing Scripts;unsupervised comparison;;Python script;;;;;0.0072;Authors;;Processing_Scripts/09e_unsupervised_comparison.py
+All parts;Processing Scripts;unsupervised outputs;;Python script;;;;;0.0048;Authors;;Processing_Scripts/09f_unsupervised_outputs.py
+All parts;Processing Scripts;15 classifications;;Python script;;;;;0.01;Authors;;Processing_Scripts/10_15_classifications.py
+All parts;Processing Scripts;visual check;;Python script;;;;;0.0013;Authors;;Processing_Scripts/15b_visual_check.py
+All parts;Processing Scripts;19 changes;;Python script;;;;;0.01;Authors;;Processing_Scripts/16_19_changes.py
+All parts;Processing Scripts;download ghsl;;Python script;;;;;0.0012;Authors;;Processing_Scripts/20a_download_ghsl.py
+All parts;Processing Scripts;worldpop population;;Python script;;;;;0.0057;Authors;;Processing_Scripts/20b_worldpop_population.py
+All parts;Processing Scripts;layout composite plate;;Python script;;;;;0.0046;Authors;;Processing_Scripts/21a_layout_composite_plate.py
+All parts;Processing Scripts;all landsat plates;;Python script;;;;;0.01;Authors;;Processing_Scripts/21b_all_landsat_plates.py
+All parts;Processing Scripts;download dem osm;;Python script;;;;;0.0032;Authors;;Processing_Scripts/21c_download_dem_osm.py
+All parts;Processing Scripts;terrain qgis;;Python script;;;;;0.0023;Authors;;Processing_Scripts/21d_terrain_qgis.py
+All parts;Processing Scripts;terrain distances;;Python script;;;;;0.0062;Authors;;Processing_Scripts/21e_terrain_distances.py
+All parts;Processing Scripts;terrain plates;;Python script;;;;;0.0080;Authors;;Processing_Scripts/21f_terrain_plates.py
+All parts;Processing Scripts;terrain vs isodata;;Python script;;;;;0.0019;Authors;;Processing_Scripts/21g_terrain_vs_isodata.py
+All parts;Processing Scripts;distance dem streams;;Python script;;;;;0.0023;Authors;;Processing_Scripts/21h_distance_dem_streams.py
+All parts;Processing Scripts;spatial statistics;;Python script;;;;;0.0055;Authors;;Processing_Scripts/22_spatial_statistics.py
+All parts;Processing Scripts;24 markov ca;;Python script;;;;;0.01;Authors;;Processing_Scripts/23_24_markov_ca.py
+All parts;Processing Scripts;scenario 2036;;Python script;;;;;0.0083;Authors;;Processing_Scripts/24b_scenario_2036.py
+All parts;Processing Scripts;sentinel2 2026;;Python script;;;;;0.0058;Authors;;Processing_Scripts/27_sentinel2_2026.py
+All parts;Processing Scripts;final layers;;Python script;;;;;0.0017;Authors;;Processing_Scripts/32_final_layers.py
+All parts;Processing Scripts;sentinel 10m originals;;Python script;;;;;0.0038;Authors;;Processing_Scripts/35a_sentinel_10m_originals.py
+All parts;Processing Scripts;sentinel pca 10m;;Python script;;;;;0.0047;Authors;;Processing_Scripts/35b_sentinel_pca_10m.py
+All parts;Processing Scripts;sentinel plate 10m;;Python script;;;;;0.0052;Authors;;Processing_Scripts/35c_sentinel_plate_10m.py
+All parts;Processing Scripts;pca mnf functions;;Python script;;;;;0.0010;Authors;;Processing_Scripts/pca_mnf_functions.py
+All parts;Processing Scripts;run bg;;Python script;;;;;0.0008;Authors;;Processing_Scripts/run_bg.py
+All parts;QGIS Projects;Ankadivory GIS Data;;QGIS project;;;;;0.13;Authors;;QGIS_Projects/Ankadivory_GIS_Data.qgz

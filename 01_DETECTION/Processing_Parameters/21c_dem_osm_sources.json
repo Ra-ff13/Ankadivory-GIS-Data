@@ -1,0 +1,57 @@
+{
+  "bbox_wgs84": [
+    46.88,
+    -19.36,
+    47.97,
+    -18.33
+  ],
+  "dem": [
+    {
+      "file": "Copernicus_DSM_COG_10_S20_00_E047_00_DEM.tif",
+      "url": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_S20_00_E047_00_DEM.tif",
+      "sha256": "4a5717a9cbb9983798b9085af6e131af389bc4e3717e65165d84a8ad31b31e41"
+    },
+    {
+      "file": "Copernicus_DSM_COG_10_S20_00_E046_00_DEM.tif",
+      "url": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_S20_00_E046_00_DEM.tif",
+      "sha256": "97fee27b38a43927a1e6447b74aea9ebef937154dc9b430ed2ec513a8695107c"
+    },
+    {
+      "file": "Copernicus_DSM_COG_10_S19_00_E047_00_DEM.tif",
+      "url": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_S19_00_E047_00_DEM.tif",
+      "sha256": "90e7a1c3aefcc08c53c531f6936d5800dff61aa63e0e2f9abc8725add57eb4dd"
+    },
+    {
+      "file": "Copernicus_DSM_COG_10_S19_00_E046_00_DEM.tif",
+      "url": "https://elevationeuwest.blob.core.windows.net/copernicus-dem/COP30_hh/Copernicus_DSM_COG_10_S19_00_E046_00_DEM.tif",
+      "sha256": "b039d2da55a871c8a93fb5ed4420270234068a10ce91f434644e08290cc11462"
+    }
+  ],
+  "osm": [
+    {
+      "file": "osm_roads.json",
+      "objects": 32455,
+      "osm_date": "2026-12-25T16:15:21Z",
+      "query": "way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified)(_link)?$\"](-19.36,46.88,-18.33,47.97);out geom;"
+    },
+    {
+      "file": "osm_waterways.json",
+      "objects": 9850,
+      "osm_date": "2026-12-25T16:17:21Z",
+      "query": "way[\"waterway\"~\"^(river|stream|canal)$\"](-19.36,46.88,-18.33,47.97);out geom;"
+    },
+    {
+      "file": "osm_water_areas.json",
+      "objects": 1042,
+      "osm_date": "2026-12-25T16:18:21Z",
+      "query": "(way[\"natural\"=\"water\"](-19.36,46.88,-18.33,47.97);relation[\"natural\"=\"water\"](-19.36,46.88,-18.33,47.97););out geom;"
+    },
+    {
+      "file": "osm_places.json",
+      "objects": 942,
+      "osm_date": "2026-12-25T16:18:21Z",
+      "query": "node[\"place\"~\"^(city|town|suburb|village)$\"](-19.36,46.88,-18.33,47.97);out;"
+    }
+  ],
+  "downloaded": "2026-12-25 17:20"
+}

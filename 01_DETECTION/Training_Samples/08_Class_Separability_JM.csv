@@ -1,0 +1,46 @@
+﻿Date;Class A;Class B;Jeffries-Matusita distance (0 to 2)
+1985-03-08;Water;Rice Paddies;1.8189
+1985-03-08;Water;Other Croplands;1.9999
+1985-03-08;Water;Natural Vegetation;1.9996
+1985-03-08;Water;Bare Soil;2.0
+1985-03-08;Water;Built-up Areas;1.9999
+1985-03-08;Rice Paddies;Other Croplands;1.9148
+1985-03-08;Rice Paddies;Natural Vegetation;1.9157
+1985-03-08;Rice Paddies;Bare Soil;2.0
+1985-03-08;Rice Paddies;Built-up Areas;1.9999
+1985-03-08;Other Croplands;Natural Vegetation;0.5507
+1985-03-08;Other Croplands;Bare Soil;1.9364
+1985-03-08;Other Croplands;Built-up Areas;1.9841
+1985-03-08;Natural Vegetation;Bare Soil;1.9097
+1985-03-08;Natural Vegetation;Built-up Areas;1.9896
+1985-03-08;Bare Soil;Built-up Areas;1.9612
+2006-05-21;Water;Rice Paddies;1.8917
+2006-05-21;Water;Other Croplands;1.9997
+2006-05-21;Water;Natural Vegetation;1.9993
+2006-05-21;Water;Bare Soil;2.0
+2006-05-21;Water;Built-up Areas;1.9966
+2006-05-21;Rice Paddies;Other Croplands;1.2627
+2006-05-21;Rice Paddies;Natural Vegetation;1.5847
+2006-05-21;Rice Paddies;Bare Soil;1.9269
+2006-05-21;Rice Paddies;Built-up Areas;1.7923
+2006-05-21;Other Croplands;Natural Vegetation;1.0895
+2006-05-21;Other Croplands;Bare Soil;1.7988
+2006-05-21;Other Croplands;Built-up Areas;1.7079
+2006-05-21;Natural Vegetation;Bare Soil;1.8742
+2006-05-21;Natural Vegetation;Built-up Areas;1.8171
+2006-05-21;Bare Soil;Built-up Areas;1.9351
+2026-05-20;Water;Rice Paddies;1.8908
+2026-05-20;Water;Other Croplands;2.0
+2026-05-20;Water;Natural Vegetation;1.9996
+2026-05-20;Water;Bare Soil;2.0
+2026-05-20;Water;Built-up Areas;1.9997
+2026-05-20;Rice Paddies;Other Croplands;1.7245
+2026-05-20;Rice Paddies;Natural Vegetation;1.872
+2026-05-20;Rice Paddies;Bare Soil;1.9546
+2026-05-20;Rice Paddies;Built-up Areas;1.8895
+2026-05-20;Other Croplands;Natural Vegetation;1.2885
+2026-05-20;Other Croplands;Bare Soil;1.3523
+2026-05-20;Other Croplands;Built-up Areas;1.6438
+2026-05-20;Natural Vegetation;Bare Soil;1.9513
+2026-05-20;Natural Vegetation;Built-up Areas;1.8744
+2026-05-20;Bare Soil;Built-up Areas;1.6284
